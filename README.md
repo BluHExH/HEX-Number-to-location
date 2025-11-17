@@ -1,4 +1,4 @@
-# By For Inob Me Telegram : @hackerhex9
+# By For Inbox Me Telegram : @hackerhex9
 # 📱 Advanced Real Number to Location & Information Tool
 
 A comprehensive phone number lookup and information gathering tool designed specifically for Termux automation and command-line usage. This tool provides detailed information about phone numbers including location, carrier, timezone, spam detection, and more.
